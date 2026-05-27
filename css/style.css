@@ -1,0 +1,343 @@
+@font-face{
+    font-family: "Akt";
+    src: url(/fonts/Akt-VariableFont_wght.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Akt";
+    box-sizing: border-box;
+}
+:root{
+    --color-principal: rgb(255, 89, 0);
+    --color-secundaria: rgb(180, 45, 0);
+    --fuente-principal: "Akt", sans-serif
+}
+body{
+    /* esto es para que 1rem equivalga a 16px */
+    font-size: 62.5%;
+}
+/* estilos del header */
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 12vh;
+    background-color: var(--color-principal);
+}
+.header .logo img{
+    width: 150px;
+}
+.header .category img, .f-c-user img, span{
+    width: 30px;
+    color: rgb(243, 243, 243);
+    font-size: 1rem;
+}
+.header .search input{
+    width: 900px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    padding: 1rem;
+}
+.nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 2vh;
+    padding: 20px;
+    background-color: var(--color-secundaria);
+}
+.nav .box-nav, ul, li, a{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1rem;
+    color: white;
+    text-decoration: none;
+    gap: 3rem;
+    transition: transform 1s ease;
+}
+.nav .box-nav a:hover{
+    transform: scale(1.2);
+    transition: transform 1s ease;
+    color: black;
+}
+.no-articulos{
+    margin: 2% 0 0 5%;
+    font-size: 2rem;
+}
+.main{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 0 auto;
+    width: 95%;
+    border-radius: 20px;
+    column-gap: 10px;
+}
+.box-cel{
+    width: 100%;
+    height: 450px;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.box-cel .imagen-cel1{
+    background-image: url(/img/SAMSUNG-S25-ULTRA-TITANIUM-SILVERWHITE-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel1:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel span{
+    color: gray;
+    font-size: 0.75rem;
+}
+.box-cel button{
+    background-color: mediumturquoise;
+    font-size: 1rem;
+    color: green;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 2px;
+}
+.box-cel .imagen-cel2{
+    background-image: url(/img/24094RAD4G-BLACK-XIAOMI-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel2:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel3{
+    background-image: url(/img/24117RN76-REDMI-NOTE-14-BLACK-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel3:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel4{
+    background-image: url(/img/2412DPC0AG-POCO-X7-PRO-BLACK-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel4:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel5{
+    background-image: url(/img/CEL-POCO-X8PROMX-12256NEG-Xiaomi-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel5:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel6{
+    background-image: url(/img/CEL-SAM-S26ULTRA-12256PUR-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel6:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel7{
+    background-image: url(/img/IPHONE17256B-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel7:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel8{
+    background-image: url(/img/IPHONE17256W-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel8:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel9{
+    background-image: url(/img/MG8H4LZ-A-iPHONE-17-PRO-NARANJA-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel9:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel10{
+    background-image: url(/img/SM-A566EDS-SAMSUNG-A56-GRAFITO-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel10:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel11{
+    background-image: url(/img/SM-A566EDS-SAMSUNG-A56-PINK-1200X1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel11:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel12{
+    background-image: url(/img/xiaomi-redmi-15-pp-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel12:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel13{
+    background-image: url(/img/16283-Apple-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel13:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel14{
+    background-image: url(/img/CE111MOT48-Motorola-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel14:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel15{
+    background-image: url(/img/CE111MOT49-Motorola-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel15:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel16{
+    background-image: url(/img/CEL-XIA-17-12512VER-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel16:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel17{
+    background-image: url(/img/CEL-XIA-17ULT-16512NEG-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel17:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel18{
+    background-image: url(/img//realme-gt7-pro-gris-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel18:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel19{
+    background-image: url(/img/CE111MOT44-motorola-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel19:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel20{
+    background-image: url(/img/CE111MOT45-motorola-1200x1200-1.-700x700.jpg);
+    border-radius: 20px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s ease;
+}
+.box-cel .imagen-cel20:hover{
+    transform: scale(0.9);
+    transition: transform 1s ease;
+}
